@@ -1,0 +1,6 @@
+Jeu de données : Vehicle Dataset from CarDekho, version 4
+Créateur Kaggle : Nehal Birla
+Source : https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho
+Fichier utilisé : CAR DETAILS FROM CAR DEKHO.csv
+Licence affichée par Kaggle : Open Data Commons Open Database License (ODbL) 1.0
+Texte de la licence : https://opendatacommons.org/licenses/odbl/1-0/

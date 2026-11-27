@@ -1,0 +1,18 @@
+# Journal d'utilisation de l'IA
+
+À relire et compléter par les deux membres de l'équipe avant la remise.
+
+| Outil | Demande | Réponse reçue | Vérification faite | Décision |
+| --- | --- | --- | --- | --- |
+| Copilot Chat | Aider à démarrer le projet de prédiction de prix de voitures avec la même méthode simple que le projet 1. | Proposition de garder le sujet CarDekho, visible dans le courriel fourni. | Vérification de l'énoncé : il faut une cible, des données numériques et catégorielles et au moins 500 lignes. | Sujet gardé comme proposition à faire valider. |
+| Copilot Chat | Vérifier le lien Kaggle et la licence du jeu de données. | Le jeu est affiché avec l'ODbL 1.0. | Lecture des métadonnées de la page Kaggle et de la licence ODbL officielle. | Source et licence ajoutées au README; les obligations d'attribution doivent rester avec le CSV. |
+| Copilot Chat | Vérifier la structure et la qualité du fichier téléchargé. | Le CSV CarDekho retenu contient 4 340 lignes, 8 colonnes, aucune valeur manquante et 763 lignes répétées. | Lecture directe du CSV de l'archive Kaggle avec Python; comptage des lignes, colonnes, valeurs manquantes et doublons. | Retirer les doublons exacts; le programme vérifie à nouveau les données au lancement de l'entraînement. |
+| Copilot Chat | Choisir les caractéristiques utilisables dans un formulaire simple. | La colonne `name` a 1 491 valeurs différentes; elle produirait une liste trop longue. | Comptage des valeurs distinctes dans le CSV. | Décision modifiée : ne pas utiliser `name`; conserver les six autres caractéristiques et la justifier à l'auxiliaire. |
+| Copilot Chat | Proposer un modèle et une métrique conformes à l'énoncé. | Forêt aléatoire, RMSE, R² et référence fondée sur la moyenne. | Documentation officielle de `train_test_split` et `RandomForestRegressor`; 15 tests passés. La RMSE mesurée est INR 420 332 contre INR 567 671 pour la moyenne; R² = 0,452. | Proposition implémentée; décision finale et approbation C restent à confirmer. |
+| Copilot Chat | Concevoir une interface accessible localement. | Proposition Tkinter avec six champs, graphique et historique. | Test local de la fenêtre : prédiction, graphique et historique fonctionnent; un champ vide affiche un message et ne crée pas une prédiction. La maquette papier doit encore être présentée à l'auxiliaire. | Proposition implémentée; validation D à obtenir avant la remise. |
+| Copilot Chat | Afficher les résultats en dollars canadiens. | Conversion des prix INR en CAD au taux quotidien fixe de la Banque du Canada (0,01529 CAD par INR, 2026-11-17). | Source officielle vérifiée; conversion appliquée à la cible, aux graphiques, aux métriques, à l'interface et à l'historique; 16 tests passés. Le modèle sauvegardé prédit CAD 7 369 pour un exemple; la fenêtre après conversion reste à vérifier visuellement. | Taux conservé fixe pour que le projet fonctionne hors ligne; les membres doivent confirmer cette présentation avec l'auxiliaire. |
+| Copilot Chat | Limiter les bibliothèques et conserver les exigences du devoir. | Modèle linéaire NumPy, interface graphique avec widgets Matplotlib, modules à la racine; pandas, Matplotlib, NumPy et Seaborn comme seules dépendances de l'application. | 17 tests passés, couverture 91 %; test d'interface vérifié automatiquement. Modèle réentraîné : RMSE CAD 5 969 contre CAD 7 635 pour la moyenne, R² = 0,388. La fenêtre Matplotlib reste à vérifier visuellement. | Remplacement de la forêt aléatoire et de Tkinter; validations C et D restent à présenter à l'auxiliaire. |
+
+Ce journal décrit l'aide reçue pendant cette session. Les membres doivent ajouter
+leurs propres demandes, vérifications et décisions s'ils utilisent d'autres
+outils d'IA ou modifient ces choix.
